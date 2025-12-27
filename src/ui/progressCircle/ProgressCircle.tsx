@@ -54,7 +54,7 @@ export function ProgressCircle({
         x={center}
         y={center + 2}
         textAnchor="middle"
-        className="text-[#334155] text-[9.02px] font-medium"
+        className="text-slate-800 text-[9.02px] font-medium"
       >
         {percent}%
       </text>

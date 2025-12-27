@@ -3,3 +3,8 @@ export enum SwitchTabs {
   current = "current",
   cleared = "cleared",
 }
+
+export enum Loans {
+  myLoans = "myLoans",
+  otherLoans = "otherLoans",
+}
