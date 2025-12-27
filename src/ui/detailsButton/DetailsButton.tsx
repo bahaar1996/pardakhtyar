@@ -22,7 +22,7 @@ const DetailsButton: React.FC<TDetailsButton> = ({
   className = "",
   ...rest
 }) => {
-  console.log(width)
+
   return (
     <button
       onClick={handleOpenDetails}
