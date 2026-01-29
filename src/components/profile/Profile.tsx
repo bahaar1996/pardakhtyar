@@ -3,7 +3,7 @@ import { ProfileImg } from "../../assets/images";
 
 const Profile = () => {
   return (
-    <div className="flex items-center justify-center bg-white py-3.75 px-4 gap-2 rounded-[5px]">
+    <div className="flex items-center justify-center bg-paperWhite py-3.75 px-4 gap-2 rounded-[5px]">
       <div className="flex justify-center items-center pb-2.5">
         <img src={ProfileImg} className=" w-15 h-15 rounded-md" />
       </div>

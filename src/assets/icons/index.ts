@@ -10,3 +10,6 @@ export { default as RialDark } from "./rialDark.svg?react";
 export { default as DetailsIcon } from "./details.svg?react";
 export { default as AddIcon } from "./add.svg?react";
 export { default as FacilitiesIcon } from "./facilities.svg?react";
+
+
+

@@ -6,27 +6,18 @@ import {
   UsersIcon,
 } from "../../assets/icons";
 import { Loans, SwitchTabs } from "../../utils/consts";
+import { useNavigate } from "react-router";
 
 type TFooter = {
   activeLoan: string;
-  setActiveLoan: Dispatch<SetStateAction<Loans>>;
-  setActiveTab: Dispatch<SetStateAction<SwitchTabs>>;
 };
-const Footer = ({ activeLoan, setActiveLoan, setActiveTab }: TFooter) => {
-  const handleTabs = (tab: string) => {
-    if (tab === Loans.myLoans) {
-      setActiveLoan(Loans.myLoans);
-    } else if (tab === Loans.otherLoans) {
-      setActiveLoan(Loans.otherLoans);
-    }
-    setActiveTab(SwitchTabs.all);
-  };
-
+const Footer = ({ activeLoan }: TFooter) => {
+  const navigate = useNavigate();
   return (
-    <div className="flex justify-around gap-2 fixed bottom-0 right-0 left-0 bg-white border-t border-gray-300">
+    <div className="flex justify-around gap-2 fixed bottom-0 left-0 right-0 bg-paperWhite border-t border-gray-300">
       <button
         className="flex flex-col items-center pt-3 pb-4 cursor-pointer"
-        onClick={() => handleTabs(Loans.myLoans)}
+        onClick={() => navigate(`/${Loans.myLoans}`)}
       >
         {activeLoan === Loans.myLoans ? (
           <div className="py-1 px-5 bg-blue-100-custom rounded-2xl">
@@ -43,7 +34,7 @@ const Footer = ({ activeLoan, setActiveLoan, setActiveTab }: TFooter) => {
       </button>
       <button
         className="flex flex-col items-center pt-3 pb-4 cursor-pointer"
-        onClick={() => handleTabs(Loans.otherLoans)}
+        onClick={() => navigate(`/${Loans.otherLoans}`)}
       >
         {activeLoan === Loans.otherLoans ? (
           <div className="py-1 px-5 bg-blue-100-custom rounded-2xl">

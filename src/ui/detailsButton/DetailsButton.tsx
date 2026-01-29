@@ -3,9 +3,9 @@ import type React from "react";
 type ButtonVariant = "primary" | "outline" | "danger";
 
 const variantClasses: Record<ButtonVariant, string> = {
-  primary: "bg-blue-600 text-white border border-blue-600",
+  primary: "bg-blue-600 text-paperWhite border border-blue-600",
   outline: "border border-gray-250 text-blue-light",
-  danger: "bg-red-600 text-white border border-red-600",
+  danger: "bg-red-600 text-paperWhite border border-red-600",
 };
 
 interface TDetailsButton extends React.ButtonHTMLAttributes<HTMLButtonElement> {

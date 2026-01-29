@@ -8,11 +8,11 @@ type TTabs = {
 const Tabs = ({ activeTab, setActiveTab }: TTabs) => {
   return (
     <>
-      <div className="flex w-full justify-around bg-white mt-2.5 pr-3.5 pl-4 py-3.75 gap-1.25 rounded-[5px]">
+      <div className="flex w-full justify-around bg-paperWhite mt-2.5 pr-3.5 pl-4 py-3.75 gap-[5px] rounded-[5px]">
         <button
           onClick={() => setActiveTab(SwitchTabs.all)}
           className={`text-slate-800 text-[14px] font-medium flex justify-center items-center rounded-lg w-24 h-10 cursor-pointer ${
-            activeTab === SwitchTabs.all ? "bg-blue-100-custom" : "bg-white"
+            activeTab === SwitchTabs.all ? "bg-blue-100-custom" : "bg-paperWhite"
           }`}
         >
           همه
@@ -20,7 +20,7 @@ const Tabs = ({ activeTab, setActiveTab }: TTabs) => {
         <button
           onClick={() => setActiveTab(SwitchTabs.current)}
           className={`text-slate-800 text-[14px] font-medium flex justify-center items-center rounded-lg w-24 h-10 cursor-pointer ${
-            activeTab === SwitchTabs.current ? "bg-blue-100-custom" : "bg-white"
+            activeTab === SwitchTabs.current ? "bg-blue-100-custom" : "bg-paperWhite"
           }`}
         >
           جاری
@@ -28,13 +28,12 @@ const Tabs = ({ activeTab, setActiveTab }: TTabs) => {
         <button
           onClick={() => setActiveTab(SwitchTabs.cleared)}
           className={`text-slate-800 text-[14px] font-medium flex justify-center items-center rounded-lg w-24 h-10 cursor-pointer ${
-            activeTab === SwitchTabs.cleared ? "bg-blue-100-custom" : "bg-white"
+            activeTab === SwitchTabs.cleared ? "bg-blue-100-custom" : "bg-paperWhite"
           }`}
         >
           تسویه شده
         </button>
       </div>
-      <div className="border-b border-slate-200-custom my-4"></div>
     </>
   );
 };

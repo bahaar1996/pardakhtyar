@@ -37,9 +37,9 @@ const Card = ({ outStandingDept, percent, activeTab }: TCard) => {
   };
   return (
     <>
-      <div className="bg-white border border-gray-300 p-3 rounded-xl">
+      <div className="bg-paperWhite border border-gray-300 p-3 rounded-xl">
         <div className="flex w-full mb-3">
-          <div className="flex items-center justify-center py-1.25">
+          <div className="flex items-center justify-center py-[5px]">
             <ProgressCircle
               percent={percent}
               outStandingDept={outStandingDept ? true : false}
@@ -53,9 +53,9 @@ const Card = ({ outStandingDept, percent, activeTab }: TCard) => {
           </div>
           <div className="flex gap-2.5 ">
             {outStandingDept && (
-              <div className="flex justify-center pt-0.75 gap-1.25 text-red-600-custom font-bold text-[10px] whitespace-nowrap">
+              <div className="flex justify-center pt-0.75 gap-[5px] text-red-600-custom font-bold text-[10px] whitespace-nowrap">
                 بدهي معوقه
-                <div className="w-[10.58px] h-[10.58px] rounded-full bg-red-600-custom ring-4 ring-[#F9B3B6] mt-0.5"></div>
+                <div className="w-[6.21px] h-[6.21px] rounded-full bg-red-600-custom ring-3 ring-[#F9B3B6] mt-1"></div>
               </div>
             )}
             <div className="flex justify-center items-center bg-green-50 py-2.5 px-2 rounded-full w-12.25 h-4.5 text-green-500-custom text-[12px] font-medium">
@@ -98,7 +98,7 @@ const Card = ({ outStandingDept, percent, activeTab }: TCard) => {
               onClick={handleOpen}
               className={`${
                 outStandingDept ? "bg-red-600-custom" : "bg-blue-500-custom"
-              } flex justify-center items-center py-2 px-4 rounded-md w-37 h-8 cursor-pointer text-white font-medium text-[14px]`}
+              } flex justify-center items-center py-2 px-4 rounded-md w-37 h-8 cursor-pointer text-paperWhite font-medium text-[14px]`}
             >
               پرداخت
             </button>

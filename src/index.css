@@ -1,10 +1,21 @@
 html,
 body {
   height: 100%;
-  direction: rtl;
   background-color: #f8fafc;
   font-family: BYekan;
 }
+/* :root {
+  --font-primary: "BYekan";
+  --bg-primary: #f8fafc;
+  --max-width-app: 360px;
+}
+
+html,
+body {
+  font-family: var(--font-primary);
+  background-color: var(--bg-primary);
+  min-height: 100%;
+} */
 @font-face {
   font-family: "BYekan";
   src: url("./assets/fonts/BYekan/B\ Yekan.woff2") format("woff2"),
@@ -13,30 +24,4 @@ body {
   font-weight: normal;
   font-style: normal;
   font-display: swap;
-}
-
-@keyframes slideUp {
-  0% {
-    transform: translateY(100%);
-  }
-  100% {
-    transform: translateY(0);
-  }
-}
-
-.animate-slide-up {
-  animation: slideUp 0.35s ease-out forwards;
-}
-
-@keyframes slideDown {
-  0% {
-    transform: translateY(0);
-  }
-  100% {
-    transform: translateY(100%);
-  }
-}
-
-.animate-slide-down {
-  animation: slideDown 0.35s ease-in forwards;
 }

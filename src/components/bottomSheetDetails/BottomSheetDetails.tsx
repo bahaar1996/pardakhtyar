@@ -11,7 +11,7 @@ const BottomSheetDetails = ({
   return (
     <div className="fixed inset-0 bg-black-33 z-50 flex items-end ">
       <div
-        className={`bg-white rounded-t-xl w-full py-6  overflow-y-auto min-h-190  max-h-190 ${
+        className={`bg-paperWhite rounded-t-xl w-full py-6  overflow-y-auto min-h-190  max-h-190 ${
           showSheetDetails ? " animate-slide-up" : " animate-slide-down"
         } `}
       >
@@ -162,7 +162,7 @@ const BottomSheetDetails = ({
           </div>
         </div>
       </div>
-      <div className="fixed bottom-0 left-0 right-0 pt-3 pb-4 px-4 border-t border-gray-300 bg-white h-20.25">
+      <div className="fixed bottom-0 left-0 right-0 pt-3 pb-4 px-4 border-t border-gray-300 bg-paperWhite h-20.25">
         <button
           onClick={handleCloseDetails}
           className="flex justify-center items-center w-full cursor-pointer border border-gray-250 rounded-md gap-8 h-10.75 text-blue-light font-medium text-[14px]"

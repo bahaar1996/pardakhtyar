@@ -18,7 +18,7 @@ const BottomSheetPay = ({ showSheetPay, handleClose }: TBottomSheetPay) => {
   return (
     <div className="fixed inset-0 bg-black-33 z-40 flex items-end justify-center">
       <div
-        className={`bg-white min-h-140 rounded-t-xl w-full py-6 ${
+        className={`bg-paperWhite min-h-140 rounded-t-xl w-full py-6 ${
           showSheetPay ? " animate-slide-up" : " animate-slide-down"
         }`}
       >
@@ -106,7 +106,7 @@ const BottomSheetPay = ({ showSheetPay, handleClose }: TBottomSheetPay) => {
           <button
             className={`${
               isEmptyValue ? "bg-slate-200" : "bg-blue-500-custom"
-            } flex justify-center items-center rounded-md py-2 px-4 h-10.75 cursor-pointer text-white text-[14px] font-medium`}
+            } flex justify-center items-center rounded-md py-2 px-4 h-10.75 cursor-pointer text-paperWhite text-[14px] font-medium`}
             disabled={isEmptyValue}
           >
             پرداخت
