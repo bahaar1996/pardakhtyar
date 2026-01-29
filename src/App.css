@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* @import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+@layer base {
+  html,
+  body {
+    font-family: "BYekan";
+    @apply min-h-full bg-slate-50;
+  }
+} */
+
+@theme {
+  --color-gray-300: #e5e7eb;
+  --color-paperWhite: #ffffff;
+  --color-gray-250: #ebebeb;
+  --color-blue-light: #2563eb;
+  --color-slate-400: #94a3b8;
+  --color-black-33: #00000054;
+  --color-gray-100: #f0f0f0;
+  --color-slate-800: #334155;
+  --color-slate-500: #64748b;
+  --color-slate-200: #cbd5e1;
+  --color-red-600-custom: #c5171e;
+  --color-green-50: #f0fdf4;
+  --color-slate-100: #f1f5f9;
+  --color-slate-700: #475569;
+  --color-blue-500-custom: #3b72f6;
+  --color-blue-300-custom: #5a8af8;
+  --color-blue-100-custom: #dbeafe;
+  --color-green-500-custom: #10b981;
+  --color-blue-400-custom: #60a5fa;
+  --color-gray-50-custom: #f4f4f4;
+  --color-blue-50-custom: #eff6ff;
+  --color-yellow-100-custom: #feedd4;
+  --color-yellow-400-custom: #fbb54b;
+  --color-yellow-300-custom: #fcc46f;
+  --color-green-400-custom: #34d399;
+  --color-green-700-custom: #059669;
+  --color-orange-500-custom: #ff6400;
+  --color-slate-200-custom: #e2e8f0;
+  --color-slate-50: #f8fafc;
+
+  --animate-slide-up: slideUp 0.35s ease-out forwards;
+
+  @keyframes slideUp {
+    0% {
+      transform: translateY(100%);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+  --animate-slide-down: slideDown 0.35s ease-in forwards;
+
+  @keyframes slideDown {
+    0% {
+      transform: translateY(0);
+    }
+    100% {
+      transform: translateY(100%);
+    }
+  }
+}

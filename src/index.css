@@ -1,0 +1,27 @@
+html,
+body {
+  height: 100%;
+  background-color: #f8fafc;
+  font-family: BYekan;
+}
+/* :root {
+  --font-primary: "BYekan";
+  --bg-primary: #f8fafc;
+  --max-width-app: 360px;
+}
+
+html,
+body {
+  font-family: var(--font-primary);
+  background-color: var(--bg-primary);
+  min-height: 100%;
+} */
+@font-face {
+  font-family: "BYekan";
+  src: url("./assets/fonts/BYekan/B\ Yekan.woff2") format("woff2"),
+    url("./assets/fonts/BYekan/B\ Yekan.woff") format("woff"),
+    url("./assets/fonts/BYekan/B\ Yekan.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
